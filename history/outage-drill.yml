@@ -1,7 +1,7 @@
-url: https://ganttle.com/api/v1/outage-drill-404
-status: down
-code: 404
-responseTime: 69
-lastUpdated: 2026-12-29T21:49:00.255Z
+url: https://ganttle.com/api/health
+status: up
+code: 200
+responseTime: 167
+lastUpdated: 2026-12-29T21:52:42.666Z
 startTime: 2026-12-29T21:48:48.006Z
 generator: Upptime <https://github.com/upptime/upptime>
