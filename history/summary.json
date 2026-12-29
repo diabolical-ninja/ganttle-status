@@ -41,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/ganttle.com.ico",
     "slug": "billing-recovery",
     "status": "up",
-    "uptime": "19.28%",
-    "uptimeDay": "19.28%",
-    "uptimeWeek": "19.28%",
-    "uptimeMonth": "19.28%",
-    "uptimeYear": "19.28%",
+    "uptime": "30.77%",
+    "uptimeDay": "30.77%",
+    "uptimeWeek": "30.77%",
+    "uptimeMonth": "30.77%",
+    "uptimeYear": "30.77%",
     "time": 92,
     "timeDay": 92,
     "timeWeek": 92,
@@ -54,5 +54,23 @@
     "dailyMinutesDown": {
       "2026-12-29": 448
     }
+  },
+  {
+    "name": "Outage Drill",
+    "url": "https://ganttle.com/api/v1/outage-drill-404",
+    "icon": "https://icons.duckduckgo.com/ip3/ganttle.com.ico",
+    "slug": "outage-drill",
+    "status": "down",
+    "uptime": "100.00%",
+    "uptimeDay": "100.00%",
+    "uptimeWeek": "100.00%",
+    "uptimeMonth": "100.00%",
+    "uptimeYear": "100.00%",
+    "time": 139,
+    "timeDay": 139,
+    "timeWeek": 139,
+    "timeMonth": 139,
+    "timeYear": 139,
+    "dailyMinutesDown": {}
   }
 ]
