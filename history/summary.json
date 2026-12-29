@@ -40,19 +40,19 @@
     "url": "https://ganttle.com/api/health/recovery",
     "icon": "https://icons.duckduckgo.com/ip3/ganttle.com.ico",
     "slug": "billing-recovery",
-    "status": "down",
-    "uptime": "13.06%",
-    "uptimeDay": "13.06%",
-    "uptimeWeek": "13.06%",
-    "uptimeMonth": "13.06%",
-    "uptimeYear": "13.06%",
-    "time": 95,
-    "timeDay": 95,
-    "timeWeek": 95,
-    "timeMonth": 95,
-    "timeYear": 95,
+    "status": "up",
+    "uptime": "0.06%",
+    "uptimeDay": "0.06%",
+    "uptimeWeek": "0.06%",
+    "uptimeMonth": "0.06%",
+    "uptimeYear": "0.06%",
+    "time": 92,
+    "timeDay": 92,
+    "timeWeek": 92,
+    "timeMonth": 92,
+    "timeYear": 92,
     "dailyMinutesDown": {
-      "2026-12-29": 1
+      "2026-12-29": 448
     }
   }
 ]
