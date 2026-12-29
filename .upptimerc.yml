@@ -11,7 +11,7 @@ sites:
   - name: Billing Recovery
     url: https://ganttle.com/api/health/recovery
   - name: Outage Drill
-    url: https://ganttle.com/api/v1/outage-drill-404
+    url: https://ganttle.com/api/health
 
 status-website:
   cname: status.ganttle.com
