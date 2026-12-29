@@ -16,6 +16,7 @@ status-website:
   name: Ganttle Status
   introTitle: "**Ganttle** Status"
   introMessage: "Real-time availability and incident history for Ganttle frontend, API, and billing recovery."
+  css: "footer { display: none; }"
   navbar:
     - title: Home
       href: /
@@ -23,6 +24,9 @@ status-website:
       href: https://ganttle.com
     - title: GitHub
       href: https://github.com/diabolical-ninja/ganttle-status
+
+i18n:
+  footer: " "
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
